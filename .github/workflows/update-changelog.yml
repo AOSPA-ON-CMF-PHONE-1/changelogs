@@ -1,0 +1,61 @@
+#
+# Copyright (C) 2026 Paranoid Android
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+name: Update Changelogs
+
+on:
+  schedule:
+    # Run automatically every 6 hours UTC
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      force_snapshot:
+        description: "Force writing today's dated changelog snapshot even if no new commits"
+        type: boolean
+        default: false
+  repository_dispatch:
+    types: [update-changelog]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: changelog-bot
+  cancel-in-progress: false
+
+jobs:
+  update-changelogs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout changelogs repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate organization changelogs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CHANGELOG_ORG: AOSPA-ON-CMF-PHONE-1
+          FORCE_SNAPSHOT: ${{ github.event.inputs.force_snapshot || 'false' }}
+        run: python3 scripts/generate_changelog.py
+
+      - name: Commit and push updated changelogs
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changelog changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md CHANGELOG.md state.json changelogs/
+          DATE_UTC="$(date -u +%Y-%m-%d)"
+          git commit -m "chore(changelog): update organization changelogs (${DATE_UTC}) [skip ci]"
+          git push origin HEAD:main
