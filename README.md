@@ -17,27 +17,27 @@ Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-C
 
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
-| [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | `calcite` | [`6fd06e7`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/6fd06e78692a9784667714b30ce04426dfe743c5) | 2026-12-29 | Tetris: sensors: Add self-contained sensors.mtk.subhal 1.0->2.0 multihal bridge |
+| [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | `calcite` | [`d598781`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d59878146746b1c3aed618400662fceede458e18) | 2026-12-29 | Tetris: sensors: Add legacy 1.0 sensors multihal wrapper |
 | [`android_device_nothing_Tetris-kernel`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris-kernel) | `calcite` | [`d503146`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris-kernel/commit/d503146046d90ccf5b31b3e3e4b6297dacbcff45) | 2026-12-29 | vendor_boot: Ship FocalTech touch and charger modules in recovery ramdisk |
 | [`android_kernel_device_modules_6.1_nothing_mt6878`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_kernel_device_modules_6.1_nothing_mt6878) | `calcite` | [`3ef3670`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_kernel_device_modules_6.1_nothing_mt6878/commit/3ef3670c7ad643e8dbdbea35fcbfef55ec712d02) | 2026-12-15 | Initial bring-up for AOSPA in CMF Phone 1 |
-| [`proprietary_vendor_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris) | `calcite` | [`7ef02a2`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/7ef02a23bf600ad437f718e088b47f05f8b027e0) | 2026-12-29 | Tetris: Update libntcamselector.so with AI moon vendor tag support |
+| [`proprietary_vendor_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris) | `calcite` | [`54d5766`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/54d5766c517079173219e7f4f0e70927a0cca006) | 2026-12-29 | Tetris: Update libntcamselector.so for moon tag |
 
 ### Hardware & HALs
 
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
-| [`android_device_mediatek_sepolicy_vndr`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr) | `calcite` | [`a26802b`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr/commit/a26802b7eee2c2ef405b5f948221c9bbb4089008) | 2026-12-29 | sepolicy_vndr: Label IISPModule/internal/1 as mtk_hal_isphal_service for Enforcing priv_app access |
+| [`android_device_mediatek_sepolicy_vndr`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr) | `calcite` | [`db5757a`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr/commit/db5757a84bbbbb35374dbf224a0f27c182931319) | 2026-12-29 | sepolicy: Label IISPModule as mtk_hal_isphal_service |
 | [`android_external_tinycompress`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_external_tinycompress) | `calcite` | [`be81387`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_external_tinycompress/commit/be81387baf262ac8f13bf542d6ef9793268f5292) | 2026-12-15 | Initial bring-up for AOSPA in CMF Phone 1 |
-| [`android_hardware_mediatek`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek) | `calcite` | [`4121373`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/4121373f0c9af71e457e6bc355a75e22f7d389d2) | 2026-12-29 | usb: gadget: Create mtk_rndis.gs4 after vendor_dlkm modules load and fix os_desc/ncm.gs9 perms |
-| [`external_wpa_supplicant_8`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8) | `calcite` | [`586425b`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8/commit/586425b002976b4a63640badf8e90a6ba6b75052) | 2026-12-29 | hostapd: ctrl_iface: Avoid mkdir/rmdir on existing init-managed ctrl_iface dir |
-| [`hardware_dolby`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby) | `calcite` | [`acc3124`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/acc3124d2cc5d3d9bcb01fa7df41e8e08d2f523f) | 2026-12-29 | DolbyAtmos: Add Equalizer314 Studio DSP, expanded Volume tab, UI customization, and Maintainer page |
+| [`android_hardware_mediatek`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek) | `calcite` | [`f6916c8`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/f6916c8cbb63479748b10a6ae8b64076e581e95e) | 2026-12-29 | usb: gadget: Create mtk_rndis.gs4 after modules load |
+| [`external_wpa_supplicant_8`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8) | `calcite` | [`7038c34`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8/commit/7038c345a6385a53648bae0b11d7aa21fa119142) | 2026-12-29 | hostapd: Skip mkdir/rmdir on existing ctrl_iface dir |
+| [`hardware_dolby`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby) | `calcite` | [`097d080`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/097d080927724df2875215d4ddc7a98e29a5e769) | 2026-12-29 | DolbyAtmos: Add Studio EQ, volume controls, and UI customization |
 | [`hardware_lineage_compat`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_lineage_compat) | `calcite` | [`bd135d0`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_lineage_compat/commit/bd135d0deeaec6fe14ae51d96c022b7463663f03) | 2026-12-15 | Initial bring-up for AOSPA in CMF Phone 1 |
 
 ### System & Recovery
 
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
-| [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) | `calcite` | [`93f15c6`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/93f15c63ef69d18b9d23cf12e1cdfcca6574ea97) | 2026-12-29 | Tetris : add Nothing Camera |
+| [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) | `calcite` | [`5fb997f`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/5fb997f6d5c127a323a0e4bece0f3b331af42a92) | 2026-12-29 | Tetris: Add Nothing Camera |
 | [`bootable_recovery`](https://github.com/AOSPA-ON-CMF-PHONE-1/bootable_recovery) | `calcite` | [`b410cce`](https://github.com/AOSPA-ON-CMF-PHONE-1/bootable_recovery/commit/b410cce4ba284424aabe0e7b883c9728145be5e9) | 2026-12-29 | recovery: Fix inverted stage check and add MediaTek /sdcard mount fallback |
 | [`build_soong`](https://github.com/AOSPA-ON-CMF-PHONE-1/build_soong) | `calcite` | [`14a635d`](https://github.com/AOSPA-ON-CMF-PHONE-1/build_soong/commit/14a635d1350c0b9cd989d7097fe6a392a194832c) | 2026-12-15 | Initial bring-up for AOSPA in CMF Phone 1 |
 
@@ -46,15 +46,15 @@ Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-C
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
 | [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | `main` | [`2935302`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/29353023415d160ce8710b97e5dc50e21a8f5b91) | 2026-12-29 | profile: Update GMS reference from MindTheGapps to PixelOS GMS |
-| [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | `calcite` | [`bcfa05c`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/bcfa05c83b151ce8ffa0ca4cf56de5e4a3b6b4d7) | 2026-12-29 | manifest: Add standalone vendor/nothing/camera (Nothing Camera) |
+| [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | `calcite` | [`d3f46fd`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/d3f46fdd0d49d89a41d97339714fc39c11e49671) | 2026-12-29 | manifest: Add vendor/nothing/camera |
 
 ### Other Repositories
 
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
 | [`instruction_nod`](https://github.com/AOSPA-ON-CMF-PHONE-1/instruction_nod) | `main` | [`657cb96`](https://github.com/AOSPA-ON-CMF-PHONE-1/instruction_nod/commit/657cb967b7879d8776ad1369c6ec4c34496f778d) | 2026-12-29 | Update PenguinOS_Tetris_Flashing_Instructions.md |
-| [`OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA) | `main` | [`55ff04a`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA/commit/55ff04adbcb56e894a4e2aed96abafb7f720c776) | 2026-12-29 | ota: Remove compiled __pycache__ artifacts and add .gitignore |
-| [`proprietary_vendor_nothing_camera`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera) | `calcite` | [`0d32297`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera/commit/0d32297b1b39f096c24b790b70f273c8f6a78429) | 2026-12-29 | camera: Import deduplicated Nothing Camera (NtCam v1.23) as standalone vendor/nothing/camera |
+| [`OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA) | `main` | [`6ec3d41`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA/commit/6ec3d415dda78e367303714c795eb3550fca274f) | 2026-12-29 | ota: Remove __pycache__ and add .gitignore |
+| [`proprietary_vendor_nothing_camera`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera) | `calcite` | [`3d53f4c`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera/commit/3d53f4c2fc0ab4a1e63a2f7422edc23bde09654a) | 2026-12-29 | camera: Import Nothing Camera (v1.23) |
 
 ## Dated Snapshots
 

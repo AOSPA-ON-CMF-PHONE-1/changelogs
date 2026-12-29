@@ -2,22 +2,22 @@
   "org": "AOSPA-ON-CMF-PHONE-1",
   "latest_commits": {
     ".github": "29353023415d160ce8710b97e5dc50e21a8f5b91",
-    "OTA": "55ff04adbcb56e894a4e2aed96abafb7f720c776",
-    "android_device_mediatek_sepolicy_vndr": "a26802b7eee2c2ef405b5f948221c9bbb4089008",
-    "android_device_nothing_Tetris": "6fd06e78692a9784667714b30ce04426dfe743c5",
+    "OTA": "6ec3d415dda78e367303714c795eb3550fca274f",
+    "android_device_mediatek_sepolicy_vndr": "db5757a84bbbbb35374dbf224a0f27c182931319",
+    "android_device_nothing_Tetris": "d59878146746b1c3aed618400662fceede458e18",
     "android_device_nothing_Tetris-kernel": "d503146046d90ccf5b31b3e3e4b6297dacbcff45",
     "android_external_tinycompress": "be81387baf262ac8f13bf542d6ef9793268f5292",
-    "android_hardware_mediatek": "4121373f0c9af71e457e6bc355a75e22f7d389d2",
+    "android_hardware_mediatek": "f6916c8cbb63479748b10a6ae8b64076e581e95e",
     "android_kernel_device_modules_6.1_nothing_mt6878": "3ef3670c7ad643e8dbdbea35fcbfef55ec712d02",
-    "android_manifest": "bcfa05c83b151ce8ffa0ca4cf56de5e4a3b6b4d7",
-    "android_vendor_aospa": "93f15c63ef69d18b9d23cf12e1cdfcca6574ea97",
+    "android_manifest": "d3f46fdd0d49d89a41d97339714fc39c11e49671",
+    "android_vendor_aospa": "5fb997f6d5c127a323a0e4bece0f3b331af42a92",
     "bootable_recovery": "b410cce4ba284424aabe0e7b883c9728145be5e9",
     "build_soong": "14a635d1350c0b9cd989d7097fe6a392a194832c",
-    "external_wpa_supplicant_8": "586425b002976b4a63640badf8e90a6ba6b75052",
-    "hardware_dolby": "acc3124d2cc5d3d9bcb01fa7df41e8e08d2f523f",
+    "external_wpa_supplicant_8": "7038c345a6385a53648bae0b11d7aa21fa119142",
+    "hardware_dolby": "097d080927724df2875215d4ddc7a98e29a5e769",
     "hardware_lineage_compat": "bd135d0deeaec6fe14ae51d96c022b7463663f03",
     "instruction_nod": "657cb967b7879d8776ad1369c6ec4c34496f778d",
-    "proprietary_vendor_nothing_Tetris": "7ef02a23bf600ad437f718e088b47f05f8b027e0",
-    "proprietary_vendor_nothing_camera": "0d32297b1b39f096c24b790b70f273c8f6a78429"
+    "proprietary_vendor_nothing_Tetris": "54d5766c517079173219e7f4f0e70927a0cca006",
+    "proprietary_vendor_nothing_camera": "3d53f4c2fc0ab4a1e63a2f7422edc23bde09654a"
   }
 }
