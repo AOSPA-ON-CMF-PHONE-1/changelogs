@@ -28,10 +28,11 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 ### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
 
-- [`d402506`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d4025065429e4b6e4c16b9fecf46fad1e5767858) Tetris: Add OrgUpdates live organization and ROM updates app *(Anshuman Ahirwar)*
-- [`1cbca31`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/1cbca31797d4246d29643514d7e3028976b4e0fe) Tetris: Fix auto-brightness, DT2W/ST2W gestures, and haptics config *(Anshuman Ahirwar)*
-- [`3c4e9c5`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/3c4e9c51259849a63874b3d9331b780083ddd5c0) Tetris: vibrator: Maximize RichTap strength and add composite haptics *(Anshuman Ahirwar)*
-- [`fb82387`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/fb82387c5c57671800702ae75e748dac5fdd341b) Tetris: sepolicy: Label camera SP-HAL libs and drop duplicate VINTF *(Anshuman Ahirwar)*
+- [`ba166b8`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/ba166b87ba701c7a9a099923f519219eb2ddfef8) Tetris: Include OrgUpdates with TetrisParts and encode prop spaces *(Anshuman Ahirwar)*
+- [`17f6189`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/17f61891446006c74157584ea07e9abc491523b1) Tetris: Add OrgUpdates organization and ROM updates app *(Anshuman Ahirwar)*
+- [`5b40fb1`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/5b40fb1e333c34f148d57871be5c9648b6b78f62) Tetris: Fix auto-brightness, touch gestures, and haptics config *(Anshuman Ahirwar)*
+- [`54ba9d4`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/54ba9d4778f15f40748c08c7d136082345112462) Tetris: vibrator: Maximize RichTap strength and add composite haptics *(Anshuman Ahirwar)*
+- [`6df301b`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/6df301baae7f0b6322b41b94265ebb6b3944bcc4) Tetris: sepolicy: Label camera SP-HAL libs and drop duplicate VINTF *(Anshuman Ahirwar)*
 - [`d4577f2`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d4577f288f5d6495915976c80fa3e2460415e29b) Tetris: Switch system, product, and system_ext to EROFS *(Anshuman Ahirwar)*
 - [`d598781`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d59878146746b1c3aed618400662fceede458e18) Tetris: sensors: Add legacy 1.0 sensors multihal wrapper *(Anshuman Ahirwar)*
 - [`e0e0734`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/e0e0734c1f2df1a29f8c3c590a414cdfa4b2400f) Tetris: Integrate standalone Nothing Camera and unset video EIS *(Anshuman Ahirwar)*
@@ -117,7 +118,7 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 ### [`proprietary_vendor_nothing_camera`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera) (`calcite`)
 
-- [`cacfa1c`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera/commit/cacfa1cbd5fe3b2479af2fbce40632ce39591569) camera: sepolicy: Fix Nothing Camera HAL and platform_app_36 denials *(Anshuman Ahirwar)*
+- [`e51d20c`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera/commit/e51d20ccfa986254e8fe48ac9ee074a463b43765) camera: sepolicy: Fix Nothing Camera HAL and app denials *(Anshuman Ahirwar)*
 - [`3d53f4c`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera/commit/3d53f4c2fc0ab4a1e63a2f7422edc23bde09654a) camera: Import Nothing Camera (v1.23) *(Anshuman Ahirwar)*
 
 ## 2026-12-27
@@ -152,7 +153,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 ### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
 
 - [`efa4609`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/efa4609f1355a78619eb4674497407cd086fdb8e) manifest: fix kernel platform manifest and document prebuilt kernel *(Anshuman Ahirwar)*
-- [`204e17e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/204e17e397b73909b01736680a6125e3110983b2) Initial bring-up for AOSPA in CMF Phone 1 *(Anshuman Ahirwar)*
 
 ### [`android_device_nothing_Tetris-kernel`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris-kernel) (`calcite`)
 
