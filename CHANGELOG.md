@@ -27,6 +27,7 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 ### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
 
+- [`d4577f2`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d4577f288f5d6495915976c80fa3e2460415e29b) Tetris: Switch system, product, and system_ext to EROFS *(Anshuman Ahirwar)*
 - [`d598781`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d59878146746b1c3aed618400662fceede458e18) Tetris: sensors: Add legacy 1.0 sensors multihal wrapper *(Anshuman Ahirwar)*
 - [`e0e0734`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/e0e0734c1f2df1a29f8c3c590a414cdfa4b2400f) Tetris: Integrate standalone Nothing Camera and unset video EIS *(Anshuman Ahirwar)*
 - [`3f51b0e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/3f51b0e966db485b0a4f9e0d252e6bc49cb01b67) Tetris: sepolicy: Label disable_rounded_corner property *(Anshuman Ahirwar)*
@@ -106,6 +107,7 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 ### [`proprietary_vendor_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris) (`calcite`)
 
+- [`51e266f`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/51e266fabedd5133fbacc721b4a866b840c830a0) Tetris: Expose camera ANC and ISPHAL libs in public.libraries.txt *(Anshuman Ahirwar)*
 - [`54d5766`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/54d5766c517079173219e7f4f0e70927a0cca006) Tetris: Update libntcamselector.so for moon tag *(Anshuman Ahirwar)*
 
 ### [`proprietary_vendor_nothing_camera`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera) (`calcite`)
@@ -220,7 +222,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 ### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
 
 - [`48c01c0`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/48c01c03481a9ccda3fcb8f53edc2adc8208abbf) Tetris: Fix Face unlock HAL camera access *(sreelekshman)*
-- [`2c2704d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/2c2704d3f3156f155a403629a8ea73dbca220419) Tetris: Hack the face unlock lib to skip sdk protections *(Saalim Quadri)*
 
 ### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
 
@@ -592,7 +593,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 ### [`proprietary_vendor_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris) (`calcite`)
 
 - [`c7ffec3`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/c7ffec33305af00253d644f719481cb8f45adb8c) Tetris: Drop MTK bluetooth audio, lbs and netdagent prebuilts *(sreelekshman)*
-- [`c41f5b7`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/c41f5b7ef9821cbb156414ccefa96b842557f7f0) Tetris: drop unused WMT launchers *(lufrz)*
 
 ## 2026-10-22
 
