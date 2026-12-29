@@ -61,7 +61,11 @@ jobs:
           git push origin HEAD:main
 
       - name: Trigger immediate org home page sync (optional ORG_BOT_TOKEN)
-        if: ${{ secrets.ORG_BOT_TOKEN != '' }}
         env:
           GH_TOKEN: ${{ secrets.ORG_BOT_TOKEN }}
-        run: gh workflow run update-org-profile.yml -R AOSPA-ON-CMF-PHONE-1/.github
+        run: |
+          if [ -n "$GH_TOKEN" ]; then
+            gh workflow run update-org-profile.yml -R AOSPA-ON-CMF-PHONE-1/.github
+          else
+            echo "No ORG_BOT_TOKEN secret set; .github sync runs automatically on its 6h schedule."
+          fi
