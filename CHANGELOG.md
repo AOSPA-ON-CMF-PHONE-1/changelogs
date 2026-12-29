@@ -8,6 +8,7 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) (`main`)
 
+- [`2935302`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/29353023415d160ce8710b97e5dc50e21a8f5b91) profile: Update GMS reference from MindTheGapps to PixelOS GMS *(Anshuman Ahirwar)*
 - [`71980bc`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/71980bc9d43bbc653afb182ddada3f0997bc0960) ci: Auto-trigger org home page sync every 30m and on profile updates *(Anshuman Ahirwar)*
 - [`682cbca`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/682cbcabf6486f062ba8366b3e84a53fa3c0b171) assets: Add AOSPA x CMF Phone 1 organization avatar and home page banner *(Anshuman Ahirwar)*
 - [`a9b924e`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/a9b924ef99c92c7b8f55f68d202a3899f1622339) profile: Wire organization home page Latest Changes to changelogs bot *(Anshuman Ahirwar)*
@@ -19,6 +20,9 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
 
+- [`1639df0`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/1639df0346ab0b29d59f3e0c8af297751f5d439b) Tetris: Remove LineageOS leftovers and migrate overlays into Nothing*ResTarget *(Anshuman Ahirwar)*
+- [`c19df46`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/c19df4695dd1421d67d20bcb83eace29333f6491) Tetris: Implement native HAL PickupSensor via /dev/hf_manager and drop NothingDoze *(Anshuman Ahirwar)*
+- [`ac8c593`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/ac8c5936603688d8afd9af5aad3b47ad26e954d2) Tetris: Guard reserved ext4 partition sizes with TARGET_DISABLES_GMS *(Anshuman Ahirwar)*
 - [`7cda265`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/7cda265294ec08104c01e600d0d1dbe30e1ea4f6) Tetris: Replace LineageOS copyright headers with Paranoid Android 2026 and add README Copyright *(Anshuman Ahirwar)*
 - [`0417b3e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/0417b3ea3666da2a906c934945f122a1133807cb) Tetris: Eliminate QS blur lag via EXPENSIVE_RENDERING CPU floor, Kawase blur, and Laminar tuning *(Anshuman Ahirwar)*
 - [`763de10`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/763de103001a68437323585f1f2ef29165da8c84) Tetris: Wire MTK Rust Power, USB Gadget, Thermal, Boot HALs, UDFPS, and disable QTI hooks *(Anshuman Ahirwar)*
@@ -36,6 +40,7 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`android_hardware_mediatek`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek) (`calcite`)
 
+- [`1caeda6`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/1caeda60a04b3215a4f24e8b92e2251bbaf3ae1f) power: laminar: Drop EXPENSIVE_RENDERING mutex guard before gpu::vote *(Anshuman Ahirwar)*
 - [`f442bc0`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/f442bc02d116f76dc4ab7c76896c7138abfa9992) mediatek: Replace LineageOS copyright headers with Paranoid Android 2026 *(Anshuman Ahirwar)*
 - [`6ba639d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/6ba639d5852598a6aef94acc21e08d990313b2c2) wlan: Provide vendor wpa_supplicant.conf prebuilt_etc for MediaTek *(Anshuman Ahirwar)*
 - [`451d667`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/451d667134b259f922f9ad325286637dee1ac853) power: laminar: Vote GPU floor immediately on EXPENSIVE_RENDERING *(Anshuman Ahirwar)*
@@ -47,10 +52,12 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) (`calcite`)
 
+- [`731293d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/731293dc0d1ad9efc0099bb541098fb21745b2fd) manifest: Switch GMS from MindTheGapps to PixelOS proprietary_vendor_pixel_gms-17 *(Anshuman Ahirwar)*
 - [`63bc791`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/63bc791b9a48011f2f2e899ca3283ce35c65f1b7) manifest: Replace private vendor/gms with MindTheGapps and update docs *(Anshuman Ahirwar)*
 
 ### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
 
+- [`8527310`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/8527310ef5e7b006762d53eb4e4a040029c1c973) aospa-target: Switch GMS to PixelOS proprietary_vendor_pixel_gms-17 and exclude prebuilt/pixel *(Anshuman Ahirwar)*
 - [`c53b25a`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/c53b25ac2ba6b2c49af4c954d6777b9dac396457) package_name: Support unpacked target-files directory from otapackage *(Anshuman Ahirwar)*
 - [`1a7ea6e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/1a7ea6e35ebb43e408716dd72525a266cab4d8c3) AOSPAFrameworksOverlay: Do not hardcode static config_navBarInteractionMode *(Anshuman Ahirwar)*
 - [`ac47946`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/ac479468b232c3101e182150814077f4d08c74ba) aospa-target: Include vendor/gapps/arm64/arm64-vendor.mk for GMS builds *(Anshuman Ahirwar)*
@@ -66,6 +73,8 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`hardware_dolby`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby) (`calcite`)
 
+- [`acc3124`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/acc3124d2cc5d3d9bcb01fa7df41e8e08d2f523f) DolbyAtmos: Add Equalizer314 Studio DSP, expanded Volume tab, UI customization, and Maintainer page *(Anshuman Ahirwar)*
+- [`1457dfc`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/1457dfccce90ef67b5bff9d0814b468d074be853) DolbyAtmos: Fix privapp-permissions package name to co.aospa.dolby *(Anshuman Ahirwar)*
 - [`c364d0a`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/c364d0a0e48bfbd28c7037c0c4c7a53c5ec44354) dolby: Replace LineageOS copyright headers with Paranoid Android 2026 *(Anshuman Ahirwar)*
 - [`e2f676a`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/e2f676a69f10726663627afed7a5588344eaec27) DolbyAtmos: Add Volume control tab to bottom pill with all-system-volumes page *(Anshuman Ahirwar)*
 
@@ -187,9 +196,6 @@ Tracking **16** active repositories (up to 25 recent commits each).
 - [`071dd99`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/071dd99e747875c66afb124eca523d12a7e7dfed) Tetris: Ship Nothing Face unlock HAL *(Mashopy)*
 - [`7d39dd9`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/7d39dd9871a2bb494b53a08ee76dac83655761cf) Revert "Tetris: Ship Nothing Face unlock HAL" *(Anshuman Ahirwar)*
 - [`0362c3e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/0362c3e42f693b5c535e47e5743701a5a477886a) Revert "Tetris: sepolicy: Allow Face unlock HAL to create dirs and files inside /data" *(Anshuman Ahirwar)*
-- [`d83a1e4`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d83a1e4ce4b5735770d8454632416ec5dadc73b2) Revert "Tetris: Hack the face unlock lib to skip sdk protections" *(Anshuman Ahirwar)*
-- [`f376be6`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/f376be636564de890e0040615ea02f2e852faaab) Revert "Tetris: Fix Face unlock HAL camera access" *(Anshuman Ahirwar)*
-- [`c065ee8`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/c065ee8971e128ad09e8833c1cbe6d47e6d3dc2e) Revert "Tetris: Restore Face Unlock support" *(Anshuman Ahirwar)*
 
 ### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
 
@@ -221,8 +227,6 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 - [`e55eb80`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/e55eb806b0cb79defc6cc839a8d107989e88b5a4) Dolby: add richer choice sheets and confirmations *(Samaksh Kamboj)*
 - [`f4f2feb`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/f4f2feb53c1c8a0a827d7aaa6cecb9d0baf3c7ae) Dolby: add expressive asynchronous state components *(Samaksh Kamboj)*
-- [`176d84e`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/176d84e3a8cde11129f7d515e500fe492aeccd13) Dolby: add expressive typography system *(Samaksh Kamboj)*
-- [`060269f`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/060269fc33e1adbf39655d399d1dbaf740eea5dd) Dolby: fix slider and top app bar compile errors *(Samaksh Kamboj)*
 
 ## 2026-12-08
 
@@ -301,12 +305,6 @@ Tracking **16** active repositories (up to 25 recent commits each).
 ### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
 
 - [`0aa4e6e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/0aa4e6e74a265e49d1cff30d0dd8e03e023fb71e) release: cp2a: Enable the QPR2 animation library and lockscreen-gone flags *(Saikiran)*
-
-## 2026-12-03
-
-### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
-
-- [`24ffb46`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/24ffb468a665cce2e7e5eda8b9f8340e7bb4f80c) overlay: Mute ringing with power and volume up by default *(Saikiran)*
 
 ## 2026-12-01
 
@@ -538,12 +536,6 @@ Tracking **16** active repositories (up to 25 recent commits each).
 - [`59913a6`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr/commit/59913a62b5c4122ac2a0a3967c15fe8b87774f2c) base: vendor: Label apusys library *(rexix01)*
 - [`2b8ec66`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr/commit/2b8ec66f680aa48f7782793c3fbafcaa7dca0144) base: vendor: Label AAL Sec library *(rexix01)*
 - [`29da380`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr/commit/29da3808f4d3d877f3207b750308daefaea16484) base: vendor: Label MediaTek Codec2 HAL *(rexix01)*
-
-## 2026-10-27
-
-### [`android_hardware_mediatek`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek) (`calcite`)
-
-- [`131a307`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/131a3075b55ef5a86a6988de63fc830153aeb91a) overlay: Introduce MssiDeviceAsWebcamOverlay *(Mashopy)*
 
 ## 2026-10-26
 
