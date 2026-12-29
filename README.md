@@ -46,7 +46,7 @@ Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-C
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
 | [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | `main` | [`2935302`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/29353023415d160ce8710b97e5dc50e21a8f5b91) | 2026-12-29 | profile: Update GMS reference from MindTheGapps to PixelOS GMS |
-| [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | `calcite` | [`acf45f1`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/acf45f179730028992f61e5cd18f6548be4498c6) | 2026-12-29 | manifest: Make Tetris.xml ROM-agnostic and split AOSPA/PenguinOS overrides into Tetris-aospa.xml |
+| [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | `calcite` | [`75dea0e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/75dea0e39eb37ae1f128f3947901e695eb377bfd) | 2026-12-29 | manifest: Scope local manifest explicitly to CLO / AOSPA-based ROMs |
 
 ### Other Repositories
 

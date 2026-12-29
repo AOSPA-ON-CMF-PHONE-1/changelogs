@@ -6,4 +6,4 @@ Commits collected across [`AOSPA-ON-CMF-PHONE-1`](https://github.com/AOSPA-ON-CM
 
 ### [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) (`calcite`)
 
-- [`acf45f1`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/acf45f179730028992f61e5cd18f6548be4498c6) manifest: Make Tetris.xml ROM-agnostic and split AOSPA/PenguinOS overrides into Tetris-aospa.xml *(Anshuman Ahirwar)*
+- [`75dea0e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/75dea0e39eb37ae1f128f3947901e695eb377bfd) manifest: Scope local manifest explicitly to CLO / AOSPA-based ROMs *(Anshuman Ahirwar)*

@@ -55,6 +55,7 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) (`calcite`)
 
+- [`75dea0e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/75dea0e39eb37ae1f128f3947901e695eb377bfd) manifest: Scope local manifest explicitly to CLO / AOSPA-based ROMs *(Anshuman Ahirwar)*
 - [`acf45f1`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/acf45f179730028992f61e5cd18f6548be4498c6) manifest: Make Tetris.xml ROM-agnostic and split AOSPA/PenguinOS overrides into Tetris-aospa.xml *(Anshuman Ahirwar)*
 - [`3350c67`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/3350c674798dc008905fadb30a6fdc334702fc1a) manifest: Switch signing keys to vendor/aospa-priv/keys and document user release-key builds *(Anshuman Ahirwar)*
 - [`731293d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/731293dc0d1ad9efc0099bb541098fb21745b2fd) manifest: Switch GMS from MindTheGapps to PixelOS proprietary_vendor_pixel_gms-17 *(Anshuman Ahirwar)*
