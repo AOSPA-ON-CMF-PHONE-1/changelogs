@@ -45,7 +45,7 @@ Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-C
 
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
-| [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | `main` | [`a9b924e`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/a9b924ef99c92c7b8f55f68d202a3899f1622339) | 2026-12-29 | profile: Wire organization home page Latest Changes to changelogs bot |
+| [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | `main` | [`71980bc`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/71980bc9d43bbc653afb182ddada3f0997bc0960) | 2026-12-29 | ci: Auto-trigger org home page sync every 30m and on profile updates |
 | [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | `calcite` | [`63bc791`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/63bc791b9a48011f2f2e899ca3283ce35c65f1b7) | 2026-12-29 | manifest: Replace private vendor/gms with MindTheGapps and update docs |
 
 ### Other Repositories
