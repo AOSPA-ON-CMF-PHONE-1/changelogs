@@ -3,13 +3,13 @@
   "latest_commits": {
     ".github": "29353023415d160ce8710b97e5dc50e21a8f5b91",
     "OTA": "55ff04adbcb56e894a4e2aed96abafb7f720c776",
-    "android_device_mediatek_sepolicy_vndr": "258f9bb296696a36c937c5cb889d055744ac1ae8",
-    "android_device_nothing_Tetris": "901367d79e7334f7f2ff51c57b4494b162f83498",
+    "android_device_mediatek_sepolicy_vndr": "a26802b7eee2c2ef405b5f948221c9bbb4089008",
+    "android_device_nothing_Tetris": "23dec03f525627becdef597ca7a007dbee82ca17",
     "android_device_nothing_Tetris-kernel": "d503146046d90ccf5b31b3e3e4b6297dacbcff45",
     "android_external_tinycompress": "be81387baf262ac8f13bf542d6ef9793268f5292",
     "android_hardware_mediatek": "4121373f0c9af71e457e6bc355a75e22f7d389d2",
     "android_kernel_device_modules_6.1_nothing_mt6878": "3ef3670c7ad643e8dbdbea35fcbfef55ec712d02",
-    "android_manifest": "ce33cc33916ceb8cc54ebaf0d87a3eef980de2cc",
+    "android_manifest": "bcfa05c83b151ce8ffa0ca4cf56de5e4a3b6b4d7",
     "android_vendor_aospa": "b8090eda4d78a61e689963e0c9e36cfe77e88ba5",
     "bootable_recovery": "b410cce4ba284424aabe0e7b883c9728145be5e9",
     "build_soong": "14a635d1350c0b9cd989d7097fe6a392a194832c",
@@ -17,6 +17,7 @@
     "hardware_dolby": "acc3124d2cc5d3d9bcb01fa7df41e8e08d2f523f",
     "hardware_lineage_compat": "bd135d0deeaec6fe14ae51d96c022b7463663f03",
     "instruction_nod": "657cb967b7879d8776ad1369c6ec4c34496f778d",
-    "proprietary_vendor_nothing_Tetris": "dbc5ae1d08739d8cbfcb6b578b6fcec6d4bf0c64"
+    "proprietary_vendor_nothing_Tetris": "7ef02a23bf600ad437f718e088b47f05f8b027e0",
+    "proprietary_vendor_nothing_camera": "0d32297b1b39f096c24b790b70f273c8f6a78429"
   }
 }
