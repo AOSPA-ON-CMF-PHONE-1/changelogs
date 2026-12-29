@@ -6,4 +6,4 @@ Commits collected across [`AOSPA-ON-CMF-PHONE-1`](https://github.com/AOSPA-ON-CM
 
 ### [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) (`calcite`)
 
-- [`3350c67`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/3350c674798dc008905fadb30a6fdc334702fc1a) manifest: Switch signing keys to vendor/aospa-priv/keys and document user release-key builds *(Anshuman Ahirwar)*
+- [`acf45f1`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/acf45f179730028992f61e5cd18f6548be4498c6) manifest: Make Tetris.xml ROM-agnostic and split AOSPA/PenguinOS overrides into Tetris-aospa.xml *(Anshuman Ahirwar)*
