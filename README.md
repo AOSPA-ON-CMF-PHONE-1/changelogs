@@ -17,9 +17,10 @@ Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-C
 
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
-| [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | `calcite` | [`d4577f2`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d4577f288f5d6495915976c80fa3e2460415e29b) | 2026-12-29 | Tetris: Switch system, product, and system_ext to EROFS |
+| [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) | `calcite` | [`d402506`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d4025065429e4b6e4c16b9fecf46fad1e5767858) | 2026-12-29 | Tetris: Add OrgUpdates live organization and ROM updates app |
 | [`android_device_nothing_Tetris-kernel`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris-kernel) | `calcite` | [`d503146`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris-kernel/commit/d503146046d90ccf5b31b3e3e4b6297dacbcff45) | 2026-12-29 | vendor_boot: Ship FocalTech touch and charger modules in recovery ramdisk |
 | [`android_kernel_device_modules_6.1_nothing_mt6878`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_kernel_device_modules_6.1_nothing_mt6878) | `calcite` | [`3ef3670`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_kernel_device_modules_6.1_nothing_mt6878/commit/3ef3670c7ad643e8dbdbea35fcbfef55ec712d02) | 2026-12-15 | Initial bring-up for AOSPA in CMF Phone 1 |
+| [`proprietary_vendor_nothing_camera`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera) | `calcite` | [`cacfa1c`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera/commit/cacfa1cbd5fe3b2479af2fbce40632ce39591569) | 2026-12-29 | camera: sepolicy: Fix Nothing Camera HAL and platform_app_36 denials |
 | [`proprietary_vendor_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris) | `calcite` | [`51e266f`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/51e266fabedd5133fbacc721b4a866b840c830a0) | 2026-12-29 | Tetris: Expose camera ANC and ISPHAL libs in public.libraries.txt |
 
 ### Hardware & HALs
@@ -45,7 +46,7 @@ Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-C
 
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
-| [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | `main` | [`2935302`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/29353023415d160ce8710b97e5dc50e21a8f5b91) | 2026-12-29 | profile: Update GMS reference from MindTheGapps to PixelOS GMS |
+| [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | `main` | [`ebc6a0d`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/ebc6a0d13a26f44269dbc08448503fc167fe8eb5) | 2026-12-29 | bot: Use off-peak cron schedule and scope bot guard to push events |
 | [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | `calcite` | [`d3f46fd`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/d3f46fdd0d49d89a41d97339714fc39c11e49671) | 2026-12-29 | manifest: Add vendor/nothing/camera |
 
 ### Other Repositories
@@ -54,7 +55,6 @@ Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-C
 | :--- | :--- | :--- | :--- | :--- |
 | [`instruction_nod`](https://github.com/AOSPA-ON-CMF-PHONE-1/instruction_nod) | `main` | [`657cb96`](https://github.com/AOSPA-ON-CMF-PHONE-1/instruction_nod/commit/657cb967b7879d8776ad1369c6ec4c34496f778d) | 2026-12-29 | Update PenguinOS_Tetris_Flashing_Instructions.md |
 | [`OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA) | `main` | [`6ec3d41`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA/commit/6ec3d415dda78e367303714c795eb3550fca274f) | 2026-12-29 | ota: Remove __pycache__ and add .gitignore |
-| [`proprietary_vendor_nothing_camera`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera) | `calcite` | [`3d53f4c`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_camera/commit/3d53f4c2fc0ab4a1e63a2f7422edc23bde09654a) | 2026-12-29 | camera: Import Nothing Camera (v1.23) |
 
 ## Dated Snapshots
 
@@ -65,7 +65,7 @@ Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-C
 - Changelogs workflow: [`.github/workflows/update-changelog.yml`](.github/workflows/update-changelog.yml)
 - Org home page reusable workflow: [`.github/workflows/sync-org-profile.yml`](.github/workflows/sync-org-profile.yml)
 - Generator: [`scripts/generate_changelog.py`](scripts/generate_changelog.py)
-- Polls all public repositories in `AOSPA-ON-CMF-PHONE-1` every 6 hours, updates `CHANGELOG.md`, `README.md`, `changelogs/latest.md`, and dated snapshots in this repository, and keeps the **Latest Changes** table on the [`AOSPA-ON-CMF-PHONE-1`](https://github.com/AOSPA-ON-CMF-PHONE-1) home page synced automatically via `github-actions[bot]`.
+- Polls all public repositories in `AOSPA-ON-CMF-PHONE-1` every 30 minutes (off-peak `:17` / `:47` UTC), updates `CHANGELOG.md`, `README.md`, `changelogs/latest.md`, and dated snapshots in this repository, and keeps the **Latest Changes** table on the [`AOSPA-ON-CMF-PHONE-1`](https://github.com/AOSPA-ON-CMF-PHONE-1) home page synced automatically via `github-actions[bot]`.
 - Zero PATs or manual secrets required (uses GitHub's native short-lived `GITHUB_TOKEN`).
 
 ## Copyright

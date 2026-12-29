@@ -1,10 +1,10 @@
 {
   "org": "AOSPA-ON-CMF-PHONE-1",
   "latest_commits": {
-    ".github": "29353023415d160ce8710b97e5dc50e21a8f5b91",
+    ".github": "ebc6a0d13a26f44269dbc08448503fc167fe8eb5",
     "OTA": "6ec3d415dda78e367303714c795eb3550fca274f",
     "android_device_mediatek_sepolicy_vndr": "db5757a84bbbbb35374dbf224a0f27c182931319",
-    "android_device_nothing_Tetris": "d4577f288f5d6495915976c80fa3e2460415e29b",
+    "android_device_nothing_Tetris": "d4025065429e4b6e4c16b9fecf46fad1e5767858",
     "android_device_nothing_Tetris-kernel": "d503146046d90ccf5b31b3e3e4b6297dacbcff45",
     "android_external_tinycompress": "be81387baf262ac8f13bf542d6ef9793268f5292",
     "android_hardware_mediatek": "f6916c8cbb63479748b10a6ae8b64076e581e95e",
@@ -18,6 +18,6 @@
     "hardware_lineage_compat": "bd135d0deeaec6fe14ae51d96c022b7463663f03",
     "instruction_nod": "657cb967b7879d8776ad1369c6ec4c34496f778d",
     "proprietary_vendor_nothing_Tetris": "51e266fabedd5133fbacc721b4a866b840c830a0",
-    "proprietary_vendor_nothing_camera": "3d53f4c2fc0ab4a1e63a2f7422edc23bde09654a"
+    "proprietary_vendor_nothing_camera": "cacfa1cbd5fe3b2479af2fbce40632ce39591569"
   }
 }
