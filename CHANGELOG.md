@@ -27,6 +27,7 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 ### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
 
+- [`6fd06e7`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/6fd06e78692a9784667714b30ce04426dfe743c5) Tetris: sensors: Add self-contained sensors.mtk.subhal 1.0->2.0 multihal bridge *(Anshuman Ahirwar)*
 - [`23dec03`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/23dec03f525627becdef597ca7a007dbee82ca17) Tetris: Integrate standalone vendor/nothing/camera and unset forced video EIS *(Anshuman Ahirwar)*
 - [`901367d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/901367d79e7334f7f2ff51c57b4494b162f83498) Tetris: sepolicy: Label vendor.display.disable_rounded_corner as vendor_display_notch_prop *(Anshuman Ahirwar)*
 - [`8ccc42c`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/8ccc42c4a3a71e4d4e38df31ae795b83c735e470) Tetris: init: Pre-create /data/vendor/wifi/hostapd ctrl and sockets dirs *(Anshuman Ahirwar)*
@@ -73,6 +74,7 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 ### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
 
+- [`93f15c6`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/93f15c63ef69d18b9d23cf12e1cdfcca6574ea97) Tetris : add Nothing Camera *(Anshuman Ahirwar)*
 - [`b8090ed`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/b8090eda4d78a61e689963e0c9e36cfe77e88ba5) aospa-target: Avoid Dialer/GoogleDialer mutual override deadlock while keeping PrebuiltBugle *(Anshuman Ahirwar)*
 - [`8527310`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/8527310ef5e7b006762d53eb4e4a040029c1c973) aospa-target: Switch GMS to PixelOS proprietary_vendor_pixel_gms-17 and exclude prebuilt/pixel *(Anshuman Ahirwar)*
 - [`c53b25a`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/c53b25ac2ba6b2c49af4c954d6777b9dac396457) package_name: Support unpacked target-files directory from otapackage *(Anshuman Ahirwar)*
@@ -219,7 +221,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 - [`48c01c0`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/48c01c03481a9ccda3fcb8f53edc2adc8208abbf) Tetris: Fix Face unlock HAL camera access *(sreelekshman)*
 - [`2c2704d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/2c2704d3f3156f155a403629a8ea73dbca220419) Tetris: Hack the face unlock lib to skip sdk protections *(Saalim Quadri)*
-- [`44e89e3`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/44e89e36d309ad62c2ed23050f9797b22481840c) Tetris: sepolicy: Allow Face unlock HAL to create dirs and files inside /data *(Mashopy)*
 
 ### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
 
@@ -307,7 +308,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 - [`c1bec0b`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/c1bec0b93b1acf3517df067cc63bee1c52a2ac3c) aospa: add CMF Phone 1 Tetris product *(Anshuman x)*
 - [`bf99a59`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/bf99a590906d3d5d110e66ccbf016cc61f39e7da) release: enable SystemUI lockscreen_blur_throttling for cp2a *(Saikiran)*
-- [`0b213c2`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/0b213c2270fd24f936785297a75f0c03e4b40e3a) release: enable SurfaceFlinger lower_blur_fps for cp2a *(Saikiran)*
 
 ### [`external_wpa_supplicant_8`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8) (`calcite`)
 
