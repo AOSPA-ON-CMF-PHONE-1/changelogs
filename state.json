@@ -8,7 +8,7 @@
     "android_external_tinycompress": "be81387baf262ac8f13bf542d6ef9793268f5292",
     "android_hardware_mediatek": "4121373f0c9af71e457e6bc355a75e22f7d389d2",
     "android_kernel_device_modules_6.1_nothing_mt6878": "3ef3670c7ad643e8dbdbea35fcbfef55ec712d02",
-    "android_manifest": "731293dc0d1ad9efc0099bb541098fb21745b2fd",
+    "android_manifest": "3350c674798dc008905fadb30a6fdc334702fc1a",
     "android_vendor_aospa": "b8090eda4d78a61e689963e0c9e36cfe77e88ba5",
     "bootable_recovery": "b410cce4ba284424aabe0e7b883c9728145be5e9",
     "build_soong": "14a635d1350c0b9cd989d7097fe6a392a194832c",

@@ -55,6 +55,7 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) (`calcite`)
 
+- [`3350c67`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/3350c674798dc008905fadb30a6fdc334702fc1a) manifest: Switch signing keys to vendor/aospa-priv/keys and document user release-key builds *(Anshuman Ahirwar)*
 - [`731293d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/731293dc0d1ad9efc0099bb541098fb21745b2fd) manifest: Switch GMS from MindTheGapps to PixelOS proprietary_vendor_pixel_gms-17 *(Anshuman Ahirwar)*
 - [`63bc791`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/63bc791b9a48011f2f2e899ca3283ce35c65f1b7) manifest: Replace private vendor/gms with MindTheGapps and update docs *(Anshuman Ahirwar)*
 
