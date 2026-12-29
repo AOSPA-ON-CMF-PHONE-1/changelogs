@@ -28,6 +28,10 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 ### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
 
+- [`a8567c3`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/a8567c37c46dbe72fcb8477cdb34e90cf95393ef) Tetris: Polish TetrisParts UI, icons, overlays, and sensor branding *(Anshuman Ahirwar)*
+- [`ebde246`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/ebde246de119691701d3472a04428090c31c3fe7) Tetris: Rename TetrisParts package to org.aospa.settings.tetris *(Anshuman Ahirwar)*
+- [`aa09cfc`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/aa09cfc1d601fb6caa4f41ccfdf781bbcdadf75a) Tetris: Fix PenguinOS single-tap sensor type and DT2W default *(Anshuman Ahirwar)*
+- [`d1008c9`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d1008c9432e1cabe389dade57efe83d34f465ca9) Tetris: Upgrade TetrisParts to M3E Glass UI with tools and smart suite *(Anshuman Ahirwar)*
 - [`ba166b8`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/ba166b87ba701c7a9a099923f519219eb2ddfef8) Tetris: Include OrgUpdates with TetrisParts and encode prop spaces *(Anshuman Ahirwar)*
 - [`17f6189`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/17f61891446006c74157584ea07e9abc491523b1) Tetris: Add OrgUpdates organization and ROM updates app *(Anshuman Ahirwar)*
 - [`5b40fb1`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/5b40fb1e333c34f148d57871be5c9648b6b78f62) Tetris: Fix auto-brightness, touch gestures, and haptics config *(Anshuman Ahirwar)*
@@ -49,8 +53,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 - [`d1b6c7c`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/d1b6c7cae8354a52d431afdaaf9f549195da7f0a) TetrisParts: Default volume panel to left side on first boot *(Anshuman Ahirwar)*
 - [`80fdfe6`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/80fdfe6d79dc4f9407f83a764cd64ed885981c5c) Tetris: overlay: Fix navbar mode, auto-brightness, and precedence *(Anshuman Ahirwar)*
 - [`dee7b8a`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/dee7b8abf10e3aa14a5c97ab179d34454eb5324e) Tetris: udfps: Fix DSI HBM node, privapp permissions, and VINTF *(Anshuman Ahirwar)*
-- [`452afa7`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/452afa7de94600ca612e1894dae4f7096d0b9677) Tetris: wifi: Fix MTK wpa_supplicant/hostapd lib and drop dup density *(Anshuman Ahirwar)*
-- [`b609d08`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/b609d08db2fa0410f90fd24039340cb880fd9908) Tetris: init: Enable recovery boot/health HALs and UFS BSG nodes *(Anshuman Ahirwar)*
 
 ### [`android_device_nothing_Tetris-kernel`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris-kernel) (`calcite`)
 
@@ -101,6 +103,7 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 ### [`hardware_dolby`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby) (`calcite`)
 
+- [`f035db6`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/f035db627ef3af490d11e4fc10b3816cd2214e04) DolbyAtmos: Complete Equalizer 314 Studio and polish About UI *(Anshuman Ahirwar)*
 - [`097d080`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/097d080927724df2875215d4ddc7a98e29a5e769) DolbyAtmos: Add Studio EQ, volume controls, and UI customization *(Anshuman Ahirwar)*
 - [`5903946`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/5903946ec3e0cb1c45243ccaa00b98de8e68cad1) DolbyAtmos: Fix privapp-permissions package name *(Anshuman Ahirwar)*
 - [`d330a16`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/d330a16890378f3c6d43265aef2be5d5c494d23f) dolby: Update copyright headers *(Anshuman Ahirwar)*
@@ -130,12 +133,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 - [`0f4b235`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/0f4b23544b9295da3b14be9057d18bf90189c94d) aospa: Drop LMOFreeform *(Saikiran)*
 - [`be96a63`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/be96a630787c09ba08e23af1cb2467ba2818f709) aospa: Add TARGET_DISABLE_QTI_HOOKS for non-Qualcomm SoCs *(raj-tirtha)*
 
-## 2026-12-18
-
-### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
-
-- [`e840f90`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/e840f90e0b4debb3b97c1319a1ef0590398a27f8) Update copyright *(Anshuman Ahirwar)*
-
 ## 2026-12-15
 
 ### [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) (`main`)
@@ -149,10 +146,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 
 - [`b8a42c0`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr/commit/b8a42c00c5a8f49d170d58712b6aea47e16b11e0) Initial bring-up for AOSPA in CMF Phone 1 *(Anshuman Ahirwar)*
 - [`99c408d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr/commit/99c408d5c135dafb6abd337b85f92afb413ca24a) Initial bring-up for AOSPA in CMF Phone 1 *(Anshuman Ahirwar)*
-
-### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
-
-- [`efa4609`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/efa4609f1355a78619eb4674497407cd086fdb8e) manifest: fix kernel platform manifest and document prebuilt kernel *(Anshuman Ahirwar)*
 
 ### [`android_device_nothing_Tetris-kernel`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris-kernel) (`calcite`)
 
@@ -246,7 +239,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 ### [`hardware_dolby`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby) (`calcite`)
 
 - [`e55eb80`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/e55eb806b0cb79defc6cc839a8d107989e88b5a4) Dolby: add richer choice sheets and confirmations *(Samaksh Kamboj)*
-- [`f4f2feb`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby/commit/f4f2feb53c1c8a0a827d7aaa6cecb9d0baf3c7ae) Dolby: add expressive asynchronous state components *(Samaksh Kamboj)*
 
 ## 2026-12-08
 
@@ -275,10 +267,6 @@ Tracking **18** active repositories (up to 25 recent commits each).
 - [`4d74a07`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_kernel_device_modules_6.1_nothing_mt6878/commit/4d74a07d6b486640e90a84fdfb67dc81ae9b24ca) Build Tetris inline with Kleaf for LineageOS *(sreelekshman)*
 
 ## 2026-12-05
-
-### [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) (`main`)
-
-- [`bfe7113`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/bfe711303e872ffbd568ab82d1df382ec9ef6e75) org: add CMF Phone 1 build instructions *(Anshuman x)*
 
 ### [`android_device_mediatek_sepolicy_vndr`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr) (`calcite`)
 
