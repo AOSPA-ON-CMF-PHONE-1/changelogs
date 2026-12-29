@@ -8,8 +8,13 @@ name: Update Changelogs
 
 on:
   schedule:
-    # Run automatically every 6 hours UTC
-    - cron: "0 */6 * * *"
+    # Automatically poll all AOSPA-ON-CMF-PHONE-1 repos every 30 minutes
+    - cron: "*/30 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update-changelog.yml"
   workflow_dispatch:
     inputs:
       force_snapshot:
@@ -28,6 +33,7 @@ concurrency:
 
 jobs:
   update-changelogs:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout changelogs repository
@@ -67,5 +73,5 @@ jobs:
           if [ -n "$GH_TOKEN" ]; then
             gh workflow run update-org-profile.yml -R AOSPA-ON-CMF-PHONE-1/.github
           else
-            echo "No ORG_BOT_TOKEN secret set; .github sync runs automatically on its 6h schedule."
+            echo "Org home page sync runs automatically on its 30m schedule (5,35 * * * *)."
           fi
