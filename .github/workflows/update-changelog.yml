@@ -8,8 +8,8 @@ name: Update Changelogs
 
 on:
   schedule:
-    # Automatically poll all AOSPA-ON-CMF-PHONE-1 repos every 30 minutes
-    - cron: "*/30 * * * *"
+    # Poll off-peak (:17 and :47) to avoid GitHub's congested :00/:30 cron drops
+    - cron: "17,47 * * * *"
   push:
     branches: [main]
     paths:
@@ -33,7 +33,7 @@ concurrency:
 
 jobs:
   update-changelogs:
-    if: github.actor != 'github-actions[bot]'
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout changelogs repository
@@ -73,5 +73,5 @@ jobs:
           if [ -n "$GH_TOKEN" ]; then
             gh workflow run update-org-profile.yml -R AOSPA-ON-CMF-PHONE-1/.github
           else
-            echo "Org home page sync runs automatically on its 30m schedule (5,35 * * * *)."
+            echo "Org home page sync runs automatically on its 30m schedule (22,52 * * * *)."
           fi
