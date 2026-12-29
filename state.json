@@ -1,7 +1,7 @@
 {
   "org": "AOSPA-ON-CMF-PHONE-1",
   "latest_commits": {
-    ".github": "888d8bd31e6f8441ad621109816d1e32dab3cc2e",
+    ".github": "a9b924ef99c92c7b8f55f68d202a3899f1622339",
     "android_device_mediatek_sepolicy_vndr": "258f9bb296696a36c937c5cb889d055744ac1ae8",
     "android_device_nothing_Tetris": "7cda265294ec08104c01e600d0d1dbe30e1ea4f6",
     "android_device_nothing_Tetris-kernel": "d503146046d90ccf5b31b3e3e4b6297dacbcff45",

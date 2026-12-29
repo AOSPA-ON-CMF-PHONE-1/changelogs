@@ -8,6 +8,7 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) (`main`)
 
+- [`a9b924e`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/a9b924ef99c92c7b8f55f68d202a3899f1622339) profile: Wire organization home page Latest Changes to changelogs bot *(Anshuman Ahirwar)*
 - [`888d8bd`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/888d8bd31e6f8441ad621109816d1e32dab3cc2e) profile: Update org README with latest Android 17 port highlights and changelogs repo *(Anshuman Ahirwar)*
 
 ### [`android_device_mediatek_sepolicy_vndr`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_mediatek_sepolicy_vndr) (`calcite`)

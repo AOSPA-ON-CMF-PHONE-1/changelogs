@@ -3,12 +3,13 @@
 [![Update Changelogs](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs/actions/workflows/update-changelog.yml/badge.svg)](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs/actions/workflows/update-changelog.yml)
 
 Automated organization-wide changelog hub for **AOSPA / Penguin OS on Nothing CMF Phone 1 (`Tetris`, MT6878)**.
-Updated automatically every 6 hours (and on manual workflow dispatch) by `github-actions[bot]`.
+Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-CMF-PHONE-1/changelogs`](https://github.com/AOSPA-ON-CMF-PHONE-1/changelogs) and the organization home page [`AOSPA-ON-CMF-PHONE-1/.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github).
 
 ## Quick Links
 
 - [Full Organization Changelog (`CHANGELOG.md`)](CHANGELOG.md)
 - [Latest Update (`changelogs/latest.md`)](changelogs/latest.md)
+- [Organization Home Page](https://github.com/AOSPA-ON-CMF-PHONE-1)
 
 ## Repository Status
 
@@ -44,7 +45,7 @@ Updated automatically every 6 hours (and on manual workflow dispatch) by `github
 
 | Repository | Branch | Latest Commit | Date | Summary |
 | :--- | :--- | :--- | :--- | :--- |
-| [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | `main` | [`888d8bd`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/888d8bd31e6f8441ad621109816d1e32dab3cc2e) | 2026-12-29 | profile: Update org README with latest Android 17 port highlights and changelogs repo |
+| [`.github`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github) | `main` | [`a9b924e`](https://github.com/AOSPA-ON-CMF-PHONE-1/.github/commit/a9b924ef99c92c7b8f55f68d202a3899f1622339) | 2026-12-29 | profile: Wire organization home page Latest Changes to changelogs bot |
 | [`android_manifest`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest) | `calcite` | [`63bc791`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_manifest/commit/63bc791b9a48011f2f2e899ca3283ce35c65f1b7) | 2026-12-29 | manifest: Replace private vendor/gms with MindTheGapps and update docs |
 
 ### Other Repositories
@@ -59,10 +60,11 @@ Updated automatically every 6 hours (and on manual workflow dispatch) by `github
 
 ## How the Bot Works
 
-- Workflow: [`.github/workflows/update-changelog.yml`](.github/workflows/update-changelog.yml)
+- Changelogs workflow: [`.github/workflows/update-changelog.yml`](.github/workflows/update-changelog.yml)
+- Org home page reusable workflow: [`.github/workflows/sync-org-profile.yml`](.github/workflows/sync-org-profile.yml)
 - Generator: [`scripts/generate_changelog.py`](scripts/generate_changelog.py)
-- Polls all public repositories in `AOSPA-ON-CMF-PHONE-1` every 6 hours, compares against `state.json`, and commits updated changelogs as `github-actions[bot]` whenever new commits land.
-- You can also run it on demand from the **Actions -> Update Changelogs -> Run workflow** button.
+- Polls all public repositories in `AOSPA-ON-CMF-PHONE-1` every 6 hours, updates `CHANGELOG.md`, `README.md`, `changelogs/latest.md`, and dated snapshots in this repository, and keeps the **Latest Changes** table on the [`AOSPA-ON-CMF-PHONE-1`](https://github.com/AOSPA-ON-CMF-PHONE-1) home page synced automatically via `github-actions[bot]`.
+- Zero PATs or manual secrets required (uses GitHub's native short-lived `GITHUB_TOKEN`).
 
 ## Copyright
 
