@@ -59,3 +59,9 @@ jobs:
           DATE_UTC="$(date -u +%Y-%m-%d)"
           git commit -m "chore(changelog): update organization changelogs (${DATE_UTC}) [skip ci]"
           git push origin HEAD:main
+
+      - name: Trigger immediate org home page sync (optional ORG_BOT_TOKEN)
+        if: ${{ secrets.ORG_BOT_TOKEN != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.ORG_BOT_TOKEN }}
+        run: gh workflow run update-org-profile.yml -R AOSPA-ON-CMF-PHONE-1/.github
