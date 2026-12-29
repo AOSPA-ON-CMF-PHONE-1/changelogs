@@ -20,6 +20,8 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`android_device_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris) (`calcite`)
 
+- [`901367d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/901367d79e7334f7f2ff51c57b4494b162f83498) Tetris: sepolicy: Label vendor.display.disable_rounded_corner as vendor_display_notch_prop *(Anshuman Ahirwar)*
+- [`8ccc42c`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/8ccc42c4a3a71e4d4e38df31ae795b83c735e470) Tetris: init: Pre-create /data/vendor/wifi/hostapd ctrl and sockets dirs *(Anshuman Ahirwar)*
 - [`1639df0`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/1639df0346ab0b29d59f3e0c8af297751f5d439b) Tetris: Remove LineageOS leftovers and migrate overlays into Nothing*ResTarget *(Anshuman Ahirwar)*
 - [`c19df46`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/c19df4695dd1421d67d20bcb83eace29333f6491) Tetris: Implement native HAL PickupSensor via /dev/hf_manager and drop NothingDoze *(Anshuman Ahirwar)*
 - [`ac8c593`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/ac8c5936603688d8afd9af5aad3b47ad26e954d2) Tetris: Guard reserved ext4 partition sizes with TARGET_DISABLES_GMS *(Anshuman Ahirwar)*
@@ -40,6 +42,7 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`android_hardware_mediatek`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek) (`calcite`)
 
+- [`4121373`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/4121373f0c9af71e457e6bc355a75e22f7d389d2) usb: gadget: Create mtk_rndis.gs4 after vendor_dlkm modules load and fix os_desc/ncm.gs9 perms *(Anshuman Ahirwar)*
 - [`1caeda6`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/1caeda60a04b3215a4f24e8b92e2251bbaf3ae1f) power: laminar: Drop EXPENSIVE_RENDERING mutex guard before gpu::vote *(Anshuman Ahirwar)*
 - [`f442bc0`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/f442bc02d116f76dc4ab7c76896c7138abfa9992) mediatek: Replace LineageOS copyright headers with Paranoid Android 2026 *(Anshuman Ahirwar)*
 - [`6ba639d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/6ba639d5852598a6aef94acc21e08d990313b2c2) wlan: Provide vendor wpa_supplicant.conf prebuilt_etc for MediaTek *(Anshuman Ahirwar)*
@@ -57,6 +60,7 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
 
+- [`b8090ed`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/b8090eda4d78a61e689963e0c9e36cfe77e88ba5) aospa-target: Avoid Dialer/GoogleDialer mutual override deadlock while keeping PrebuiltBugle *(Anshuman Ahirwar)*
 - [`8527310`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/8527310ef5e7b006762d53eb4e4a040029c1c973) aospa-target: Switch GMS to PixelOS proprietary_vendor_pixel_gms-17 and exclude prebuilt/pixel *(Anshuman Ahirwar)*
 - [`c53b25a`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/c53b25ac2ba6b2c49af4c954d6777b9dac396457) package_name: Support unpacked target-files directory from otapackage *(Anshuman Ahirwar)*
 - [`1a7ea6e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/1a7ea6e35ebb43e408716dd72525a266cab4d8c3) AOSPAFrameworksOverlay: Do not hardcode static config_navBarInteractionMode *(Anshuman Ahirwar)*
@@ -69,6 +73,8 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ### [`external_wpa_supplicant_8`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8) (`calcite`)
 
+- [`586425b`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8/commit/586425b002976b4a63640badf8e90a6ba6b75052) hostapd: ctrl_iface: Avoid mkdir/rmdir on existing init-managed ctrl_iface dir *(Anshuman Ahirwar)*
+- [`fbf8b60`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8/commit/fbf8b60b7d7840f8ee525ab748b9de1d2fc8d42f) hostapd: acs: Fix NULL current_mode dereference in BSS-based ACS under hw_mode=any *(Anshuman Ahirwar)*
 - [`e94d896`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8/commit/e94d8964f942544004a7228dee18921129107d13) wpa_supplicant_8: Disable QTI vendor AIDL and QCA driver flags on MediaTek *(Anshuman Ahirwar)*
 
 ### [`hardware_dolby`](https://github.com/AOSPA-ON-CMF-PHONE-1/hardware_dolby) (`calcite`)
@@ -194,8 +200,6 @@ Tracking **16** active repositories (up to 25 recent commits each).
 - [`2c2704d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/2c2704d3f3156f155a403629a8ea73dbca220419) Tetris: Hack the face unlock lib to skip sdk protections *(Saalim Quadri)*
 - [`44e89e3`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/44e89e36d309ad62c2ed23050f9797b22481840c) Tetris: sepolicy: Allow Face unlock HAL to create dirs and files inside /data *(Mashopy)*
 - [`071dd99`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/071dd99e747875c66afb124eca523d12a7e7dfed) Tetris: Ship Nothing Face unlock HAL *(Mashopy)*
-- [`7d39dd9`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/7d39dd9871a2bb494b53a08ee76dac83655761cf) Revert "Tetris: Ship Nothing Face unlock HAL" *(Anshuman Ahirwar)*
-- [`0362c3e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_device_nothing_Tetris/commit/0362c3e42f693b5c535e47e5743701a5a477886a) Revert "Tetris: sepolicy: Allow Face unlock HAL to create dirs and files inside /data" *(Anshuman Ahirwar)*
 
 ### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
 
@@ -299,12 +303,6 @@ Tracking **16** active repositories (up to 25 recent commits each).
 - [`3bf7a84`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/3bf7a84252ea5da09bc8ae6fd941bba3db444fb3) Tetris: vendor: Keep hardware composition during UDFPS *(lufrz)*
 - [`b18f9ea`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/b18f9eaaff71645877e2ccceba33523f7692e928) Tetris: Kill AAL brightness support *(sreelekshman)*
 - [`37f8041`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/37f80415f42f74eabe6ca96646c8efa79629f94f) Tetris: Update proprietary blobs and firmware to Tetris_B4.1-261028-1606 *(sreelekshman)*
-
-## 2026-12-04
-
-### [`android_vendor_aospa`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa) (`calcite`)
-
-- [`0aa4e6e`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_vendor_aospa/commit/0aa4e6e74a265e49d1cff30d0dd8e03e023fb71e) release: cp2a: Enable the QPR2 animation library and lockscreen-gone flags *(Saikiran)*
 
 ## 2026-12-01
 
@@ -514,10 +512,6 @@ Tracking **16** active repositories (up to 25 recent commits each).
 
 ## 2026-10-30
 
-### [`android_hardware_mediatek`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek) (`calcite`)
-
-- [`75f0c5d`](https://github.com/AOSPA-ON-CMF-PHONE-1/android_hardware_mediatek/commit/75f0c5d1d66e32b3ea97b3548d00707345eda89c) connectivity: Introduce conninfra_loader *(Mashopy)*
-
 ### [`proprietary_vendor_nothing_Tetris`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris) (`calcite`)
 
 - [`e0a87b5`](https://github.com/AOSPA-ON-CMF-PHONE-1/proprietary_vendor_nothing_Tetris/commit/e0a87b589deb3c85ffedcfa69996863cb29fc57c) Tetris: Add nothing face unlock service *(sreelekshman)*
@@ -629,18 +623,6 @@ Tracking **16** active repositories (up to 25 recent commits each).
 ### [`external_wpa_supplicant_8`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8) (`calcite`)
 
 - [`d6dc397`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8/commit/d6dc39750ceed3ac484b8e8f124eea209a558ded) Snap for 16607288 from d7c85a0369af963b0a2953be04e45c1218c49997 to ks-qcom-26Q2-release *(Android Build Coastguard Worker)*
-
-## 2026-10-13
-
-### [`external_wpa_supplicant_8`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8) (`calcite`)
-
-- [`c3b07fe`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8/commit/c3b07fee08e866cf8e93179424712df63565cabd) nl80211: Use cached nlmode for data frame filtering *(Hu Wang)*
-
-## 2026-10-10
-
-### [`external_wpa_supplicant_8`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8) (`calcite`)
-
-- [`2454b8f`](https://github.com/AOSPA-ON-CMF-PHONE-1/external_wpa_supplicant_8/commit/2454b8ff36b1a83daab75cc5903be2efb61a1d0a) Merge tag 'LA.QSSI.17.0.r1-11300-qssi.0' of https://git.codelinaro.org/clo/la/platform/external/wpa_supplicant_8 into celerity *(redducc)*
 
 ## 2026-10-05
 
