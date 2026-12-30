@@ -55,9 +55,11 @@ Managed by a single `github-actions[bot]` codebase controlling both [`AOSPA-ON-C
 | :--- | :--- | :--- | :--- | :--- |
 | [`instruction_nod`](https://github.com/AOSPA-ON-CMF-PHONE-1/instruction_nod) | `main` | [`657cb96`](https://github.com/AOSPA-ON-CMF-PHONE-1/instruction_nod/commit/657cb967b7879d8776ad1369c6ec4c34496f778d) | 2026-12-29 | Update PenguinOS_Tetris_Flashing_Instructions.md |
 | [`OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA) | `main` | [`6ec3d41`](https://github.com/AOSPA-ON-CMF-PHONE-1/OTA/commit/6ec3d415dda78e367303714c795eb3550fca274f) | 2026-12-29 | ota: Remove __pycache__ and add .gitignore |
+| [`Penguinos_OTA`](https://github.com/AOSPA-ON-CMF-PHONE-1/Penguinos_OTA) | `main` | [`1198b61`](https://github.com/AOSPA-ON-CMF-PHONE-1/Penguinos_OTA/commit/1198b61b86b1a11cbf14dd3bdf2c1421a0904cdd) | 2026-12-14 | Merge pull request #14 from ronardnx/giulia-20261214 |
 
 ## Dated Snapshots
 
+- [2026-12-30](changelogs/2026-12-30.md)
 - [2026-12-29](changelogs/2026-12-29.md)
 
 ## How the Bot Works
